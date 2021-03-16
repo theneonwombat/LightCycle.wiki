@@ -1,6 +1,7 @@
 * `/`: splash
   * nav bar
   * welcome message/image
+  * signup/demo buttons
   * footer
 * `/login`: session form
 * `/signup`: session form
