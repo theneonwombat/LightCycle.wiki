@@ -24,7 +24,7 @@
       playerId: 1,
     }
   },
-  workouts: {
+  games: {
     1: {
       id: 1,
       duration: 37,
