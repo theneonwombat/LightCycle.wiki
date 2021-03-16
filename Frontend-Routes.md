@@ -15,11 +15,13 @@
     * route display
     * game info
   * trophies
-* `/players/training`:
-  * current players game list
-    * contains game stats, and link to detailed game view
 * `/games/gameId`
   * route display
   * game info
+* `/games/new`:
+  * form to input game data?
+  * route map
 * `/routes`:
-  * index of nearby routes
+  * map of local routes that match criteria
+* `/routes/new`:
+  * map which allows you to create a new route
