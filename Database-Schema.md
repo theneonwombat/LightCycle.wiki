@@ -23,6 +23,7 @@
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
+|`pins`|string|not null|
 |`total_distance`|integer|not null|
 |`player_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
@@ -42,7 +43,6 @@
 |`route_id`|integer|not null, foreign key|
 |`player_id`|integer|not null, foreign key|
 |`title`|string|not null|
-|`date_completed`|datetime|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
