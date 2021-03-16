@@ -1,16 +1,21 @@
-* `/`
-  * splash
-* `/login`
-  * session form
-* `/register`
-  * session form
-* `/dashboard`
+* `/`: splash
+  * nav bar
+  * welcome message/image
+  * footer
+* `/login`: session form
+* `/register`: session form
+* `/dashboard`:
   * navBar
-  * feed
-  * stats
-* `/players/:playerId`
-  * stats
-  * games
+  * feed of other players' recent games
+  * current player stat summary
+* `/players/:playerId`:
+  * player's full stats
+  * recent games
+    * route display
+    * game info
   * trophies
-* `/routes`
-  * map with local routes (requires location?)
+* `/players/training`:
+  * current players game list
+    * contains game stats, and link to detailed game view
+* `/routes`:
+  * index of nearby routes
