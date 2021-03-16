@@ -8,9 +8,9 @@
   * navBar
   * feed
   * stats
-* `/athleets/:athleetId`
+* `/players/:playerId`
   * stats
-  * workouts
+  * games
   * trophies
 * `/routes`
   * map with local routes (requires location?)
