@@ -38,11 +38,12 @@
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
-|`duration`|integer|not null|
+|`title`|string|not null|
+|`description`|string| |
 |`type`|string|not null|
+|`duration`|integer|not null|
 |`route_id`|integer|not null, foreign key|
 |`player_id`|integer|not null, foreign key|
-|`title`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
