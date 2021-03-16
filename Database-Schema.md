@@ -32,7 +32,7 @@
 
 ***
 
-## `workouts`
+## `games`
 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
