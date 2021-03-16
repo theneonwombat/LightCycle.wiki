@@ -1,36 +1,34 @@
-MVP stands for "Minimum Viable Product"!
-
-# Strava
+# LightCycle
 
 ### 1. Hosting on Heroku
 
-### 2. User Authentication
+### 2. Player Authentication
 
-* Allows for user signup, login, and logout.
+* Allows for player signup, login, and logout.
 * Demo mode for easy exploration.
 
 ### 3. Creating Routes
 
-* Users can place pins on the map to construct a route.
-* Users are able to create, read, update, and delete routes.
+* Players can place pins on the map to construct a route.
+* Players are able to create, read, update, and delete routes.
 
-### 4. Saving Workouts
+### 4. Saving Gamess
 
-* Users are able to create, read, update, and delete workouts
-* Users can specify the title, type, duration, and other details of their workouts
-* Users can save a route as a workout
+* Players are able to create, read, update, and delete games
+* Players can specify the title, type, duration, and other details of their games
+* Players can save a route as a game
 
-### 5. Workout Feed
+### 5. Game Feed
 
-* Logged in users can view a feed of their completed workouts and routes
+* Logged in users can view a feed of their completed games and routes
 * The feed is organized chronologically
-* Users can view other users' completed workouts in their feed
+* Users can view other users' completed games in their feed
 
-### 6. Workout Stats/Totals
+### 6. Game Stats/Totals
 
-* Users have a private dashboard of their completed workouts
-* The users accumulated workout time is displayed
-* The users accumulated distance traversed in workouts is displayed
+* Users have a private dashboard of their completed games
+* The users accumulated game time is displayed
+* The users accumulated distance traversed in games is displayed
 
 ### 7. Read Me
 
