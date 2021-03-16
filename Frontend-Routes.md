@@ -17,5 +17,8 @@
 * `/players/training`:
   * current players game list
     * contains game stats, and link to detailed game view
+* `/games/gameId`
+  * route display
+  * game info
 * `/routes`:
   * index of nearby routes
