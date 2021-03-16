@@ -25,6 +25,7 @@
 |`id`|integer|not null, primary key|
 |`pins`|string|not null|
 |`total_distance`|integer|not null|
+|`elevation`|integer|not null|
 |`player_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
