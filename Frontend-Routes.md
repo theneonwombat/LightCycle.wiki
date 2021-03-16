@@ -3,7 +3,7 @@
   * welcome message/image
   * footer
 * `/login`: session form
-* `/register`: session form
+* `/signup`: session form
 * `/dashboard`:
   * navBar
   * feed of other players' recent games
