@@ -23,7 +23,7 @@
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
-|`pins`|string|not null|
+|`pins`|text|not null|
 |`total_distance`|integer|not null|
 |`elevation`|integer|not null|
 |`player_id`|integer|not null, indexed, foreign key|
