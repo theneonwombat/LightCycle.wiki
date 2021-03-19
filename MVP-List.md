@@ -12,7 +12,7 @@
 * Players can place pins on the map to construct a route.
 * Players are able to create, read, update, and delete routes.
 
-### 4. Saving Gamess
+### 4. Saving Games
 
 * Players are able to create, read, update, and delete games
 * Players can specify the title, type, duration, and other details of their games
